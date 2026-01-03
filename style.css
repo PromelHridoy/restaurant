@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    /* background-color: #fff8f0; */
+    color: #333;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color:  #a9b9c9;
+}
+.navbar .logo {
+    font-size: 34px;
+    font-weight: bold;
+    color: #977344;
+}
+.navbar .logo span {
+    color: #8b913f;
+}
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+.navbar .nav-links a {
+    color: #160101;
+    text-decoration: none;
+    font-size: 24px;
+}
+.navbar .nav-links a:hover {
+    text-decoration: underline;
+    color: #4d1717;
+}
+
+#home {
+    text-align: left;
+    width: 100%;
+    height: 80vh;
+    padding: 60px 20px;
+    background-image: url(images/modern-restaurant-interior.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.home-content {
+    padding: 20px 10px;
+}
+
+#home .heading {
+    font-size: 32px;
+    color: #4d1717;
+    margin-bottom: 20px;
+}
+#home .description {
+    font-size: 22px;
+    color: #745656;
+}
+
+#menu {
+    padding: 20px;
+    background-color: #69533d94;
+}
+#menu h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #4d1717;
+}
+
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-items div {
+    text-align: center;
+}
+
+.menu-items div a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* .menu-items div img {
+    width: 200px;
+    height: auto;
+} */
+.items{
+    width: 220px;
+    height: auto;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    }
+.items:hover {
+    transform: scale(1.05);
+    }
+.menu-items div h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #333;
+    }
+
+.menu-items div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    img{
+    width: 200px;
+    height: auto;
+    position: relative;
+    }
+
+footer {
+    padding-top: 10px;
+    text-align: center;
+    background-color: #111827;
+    color: white;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.footer-box {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+.footer-box h4 {
+    margin:15px 0 5px 0;
+
+    font-size: 20px;
+    color: #F9FAFB;
+}
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+.footer-box ul li a {
+    color: #9CA3AF;
+    text-decoration: none;
+}
+.footer-box ul li a:hover {
+    text-decoration: underline;
+}
+.footer-box p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #D1D5DB;
+}
+.footer-box p:hover {
+    text-decoration: underline;
+}
+.copyright {
+    background-color: #1F2937;
+    padding: 10px;
+    font-size: 14px;
+    color: #9CA3AF;
+}
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .menu-items {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
